@@ -1,5 +1,5 @@
 /* English Master - service worker (offline). Tukar VERSI bila fail aplikasi dikemas kini. */
-const VERSI = 'english-master-v1';
+const VERSI = 'english-master-v2';
 const FAIL_UTAMA = ['./', './index.html', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
